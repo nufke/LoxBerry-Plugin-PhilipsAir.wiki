@@ -1,5 +1,7 @@
 The plugin provides the original Philips icons which can be used in your Loxone, LoxBerry or LoxBuddy app. Credit goes to @thomasloven.
 
+NOTE: The icons have no predefined colour, so an application and define the required color.
+
 | icon                                                 | name                        |
 |------------------------------------------------------|-----------------------------|
 | ![Preview](https://github.com/nufke/LoxBerry-Plugin-PhilipsAir/blob/main/icons/svg/allergen_mode.svg)           | allergen_mode.svg           |
